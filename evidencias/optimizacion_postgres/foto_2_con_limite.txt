@@ -1,0 +1,32 @@
+===== 2_con_limite  Thu Dec 17 14:10:14 -05 2026 =====
+ 14:10:14 up  2:38,  1 user,  load average: 12.43, 10.37, 7.94
+               total        used        free      shared  buff/cache   available
+Mem:           9.7Gi       6.8Gi       1.5Gi       144Mi       1.8Gi       2.9Gi
+Swap:          4.0Gi          0B       4.0Gi
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+da6e823936b3   jupyter    422.22%   4.693GiB / 9.714GiB   48.31%    2.14kB / 33kB     0B / 2.33MB      36
+268779b95030   web        101.48%   222MiB / 9.714GiB     2.23%     35.8MB / 25.1MB   4.89MB / 0B      11
+93bad0f8021d   pgadmin    0.07%     235MiB / 9.714GiB     2.36%     2.72kB / 126B     109MB / 15.1MB   7
+bb2bc91eef0f   postgres   400.43%   333MiB / 9.714GiB     3.35%     23.7MB / 34.6MB   132MB / 2.75GB   22
+top - 14:10:16 up  2:38,  1 user,  load average: 12.43, 10.37, 7.94
+Tasks:  93 total,  18 running,  75 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 50.4 us, 11.8 sy,  0.0 ni, 34.5 id,  0.0 wa,  0.0 hi,  3.4 si,  0.0 st 
+MiB Mem :   9946.8 total,   1698.7 free,   6786.9 used,   1780.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3159.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4332 root      20   0   10.9g 265544  48952 R  68.4   2.6  23:29.98 next-server (v
+    280 root      20   0 2630744  65228  32816 S  57.9   0.6   3:03.53 /usr/bin/containerd
+  25271 root      20   0 6845372   4.7g 115660 R  57.9  48.4  21:42.15 /usr/local/bin/python3.12 -m ipykernel_launcher -f /tmp/tmpvjw5n4rk.json --HistoryManag+
+    313 root      20   0 3506520 118648  64560 S  47.4   1.2   3:49.03 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+  25195 999       20   0  234880  62832  45600 R  26.3   0.6   4:54.26 postgres: admin appdb 172.19.0.5(42990) SELECT
+  25196 999       20   0  234880  62740  45508 R  26.3   0.6   4:58.89 postgres: admin appdb 172.19.0.5(43000) SELECT
+  25198 999       20   0  234880  62628  45396 R  26.3   0.6   4:50.88 postgres: admin appdb 172.19.0.5(43014) SELECT
+  25197 999       20   0  234880  62560  45328 R  21.1   0.6   4:52.16 postgres: admin appdb 172.19.0.5(43008) SELECT
+  25199 999       20   0  234880  62788  45556 R  21.1   0.6   4:50.64 postgres: admin appdb 172.19.0.5(43020) SELECT
+  25200 999       20   0  234880  62640  45400 R  21.1   0.6   4:53.78 postgres: admin appdb 172.19.0.5(43034) SELECT
+  25206 999       20   0  234880  62792  45556 R  21.1   0.6   4:53.42 postgres: admin appdb 172.19.0.5(43036) SELECT
+  25207 999       20   0  234880  62472  45228 R  21.1   0.6   4:55.03 postgres: admin appdb 172.19.0.5(43040) SELECT
+  25208 999       20   0  230624  59168  45428 R  21.1   0.6   4:54.37 postgres: admin appdb 172.19.0.5(43050) SELECT
+  25210 999       20   0  234880  62468  45224 R  21.1   0.6   4:53.14 postgres: admin appdb 172.19.0.5(43060) SELECT
+  28557 alejifr+  20   0    8744   6084   4000 R   5.3   0.1   0:00.09 top -b -n 1 -c

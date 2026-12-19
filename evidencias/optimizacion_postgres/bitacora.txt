@@ -1,0 +1,7 @@
+[14:01:45] Preparando Jupyter
+[14:02:07] Iniciando fila virtual, reportes y entrenamiento (SIN límite)
+[14:06:13] Guardada la foto '1_sin_limite'
+[14:06:13] Aplicando: docker update --cpus 4 postgres
+[14:10:16] Guardada la foto '2_con_limite'
+[14:10:17] Deteniendo todo y quitando el límite
+[14:11:31] Listo. Archivos en evidencias/optimizacion_postgres/

@@ -1,0 +1,6 @@
+Medida                                Sin límite    postgres 4 CPU
+Entrenamiento (segundos por batch)           5.9               4.5
+Fila virtual (peticiones/s)                 69.4              74.2
+Fila virtual (ms por petición)              1523              1433
+Reportes (ms por consulta)                  4758              9988
+CPU total (%)                                 98                68

@@ -1,0 +1,7 @@
+[13:45:05] Preparando Jupyter
+[13:45:28] Iniciando fila virtual, reportes y entrenamiento (SIN límite)
+[13:49:34] Guardada la foto '1_sin_limite'
+[13:49:34] Aplicando: docker update --cpus 2 jupyter
+[13:53:37] Guardada la foto '2_con_limite'
+[13:53:37] Deteniendo todo y quitando el límite
+[13:54:52] Listo. Archivos en evidencias/optimizacion/
