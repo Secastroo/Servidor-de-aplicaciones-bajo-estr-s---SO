@@ -8,5 +8,5 @@ export async function GET() {
     activo: e.activo, porSegundo: e.porSegundo, latencia: e.latencia,
     operaciones: e.operaciones, errores: e.errores, ultimoError: e.ultimoError,
   }]));
-  return Response.json({ mecanismos, actual: historial.at(-1) ?? null });
+  return Response.json({ mecanismos, actual: historial.at(-1) ?? null, historial: historial.slice(-60) });
 }
