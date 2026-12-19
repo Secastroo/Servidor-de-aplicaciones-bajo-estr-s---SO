@@ -1,0 +1,10 @@
+[13:28:14] Reiniciando Jupyter para liberar la memoria de la corrida anterior
+[13:28:37] Iniciando vmstat, iostat y docker stats
+[13:29:09] Guardada la foto '1_inicial' en evidencias/foto_1_inicial.txt
+[13:29:10] Iniciando fila virtual (HTTP) y reportes (consultas)
+[13:29:12] Iniciando el entrenamiento del notebook
+[13:32:15] Guardada la foto '2_estres' en evidencias/foto_2_estres.txt
+[13:35:19] Guardada la foto '3_estres_final' en evidencias/foto_3_estres_final.txt
+[13:35:19] Deteniendo la app y el notebook
+[13:37:23] Guardada la foto '4_recuperacion' en evidencias/foto_4_recuperacion.txt
+[13:37:23] Listo. Archivos en evidencias/

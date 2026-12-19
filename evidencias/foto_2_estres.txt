@@ -1,0 +1,47 @@
+===== 2_estres  Thu Dec 17 13:32:13 -05 2026 =====
+--- free -h
+               total        used        free      shared  buff/cache   available
+Mem:           9.7Gi       6.8Gi       1.5Gi       144Mi       1.7Gi       2.9Gi
+Swap:          4.0Gi          0B       4.0Gi
+--- uptime
+ 13:32:13 up  2:00,  1 user,  load average: 14.30, 7.09, 3.43
+--- docker stats
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+268779b95030   web        97.72%    216.1MiB / 9.714GiB   2.17%     7.19MB / 6.79MB   4.89MB / 0B       11
+93bad0f8021d   pgadmin    0.09%     234.4MiB / 9.714GiB   2.36%     2.11kB / 126B     106MB / 15.1MB    7
+bb2bc91eef0f   postgres   726.62%   342.9MiB / 9.714GiB   3.45%     5.54MB / 6.05MB   132MB / 2.71GB    22
+ec7bb26b71da   jupyter    329.05%   4.742GiB / 9.714GiB   48.82%    186kB / 140kB     12.9MB / 49.2kB   37
+--- procesos (top)
+top - 13:32:15 up  2:00,  1 user,  load average: 14.30, 7.09, 3.43
+Tasks:  89 total,  12 running,  77 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 94.1 us,  5.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   9946.8 total,   1841.7 free,   6668.9 used,   1755.9 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   3277.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  13466 root      20   0 6843224   4.7g 114696 S 106.7  48.4   6:55.31 /usr/local/bin/python3.12 -m ipykernel_launcher -f /tmp/tmp35shupok.json --HistoryManag+
+  13395 999       20   0  234880  63192  45960 R  80.0   0.6   2:27.48 postgres: admin appdb 172.19.0.5(46778) SELECT
+   4332 root      20   0   10.9g 261228  48952 R  73.3   2.6   3:51.44 next-server (v
+  13393 999       20   0  234880  62784  45552 R  73.3   0.6   2:29.72 postgres: admin appdb 172.19.0.5(46750) SELECT
+  13396 999       20   0  234880  62600  45372 R  73.3   0.6   2:29.06 postgres: admin appdb 172.19.0.5(46782) SELECT
+  13402 999       20   0  234880  62872  45628 R  73.3   0.6   2:28.57 postgres: admin appdb 172.19.0.5(46820) SELECT
+  13392 999       20   0  234880  63068  45836 R  60.0   0.6   2:29.38 postgres: admin appdb 172.19.0.5(46738) SELECT
+  13394 999       20   0  234880  62816  45580 R  60.0   0.6   2:29.07 postgres: admin appdb 172.19.0.5(46766) SELECT
+  13397 999       20   0  234880  62536  45296 R  60.0   0.6   2:30.54 postgres: admin appdb 172.19.0.5(46792) SELECT
+  13391 999       20   0  234876  62836  45608 R  53.3   0.6   2:27.96 postgres: admin appdb 172.19.0.5(46726) SELECT
+  13398 999       20   0  234880  63156  45924 R  53.3   0.6   2:31.33 postgres: admin appdb 172.19.0.5(46800) SELECT
+  13401 999       20   0  223828  53368  45932 R  20.0   0.5   2:27.58 postgres: admin appdb 172.19.0.5(46808) SELECT
+  13371 999       20   0  219084  16984  13820 S   6.7   0.2   0:01.13 postgres: admin appdb 172.19.0.5(57558) idle
+  14666 alejifr+  20   0    8744   6080   4000 R   6.7   0.1   0:00.06 top -b -n 1 -c
+      1 root      20   0   24524  15748  11668 S   0.0   0.2   0:02.49 /sbin/init
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.03 /init
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-watcher
+      7 root      20   0    3820   2296   2184 S   0.0   0.0   0:00.00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+--- pg_stat_activity
+ application_name | state  | wait_event_type | count 
+------------------+--------+-----------------+-------
+ boletas-monitor  | idle   | Client          |     1
+ boletas-reportes | active |                 |    10
+ boletas-web      | idle   | Client          |     5
+(3 rows)
+
