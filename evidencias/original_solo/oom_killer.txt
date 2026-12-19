@@ -1,0 +1,3 @@
+[Fri Dec 18 23:21:55 2026] systemd-journal invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=-250
+[Fri Dec 18 23:21:55 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=systemd-journald.service,mems_allowed=0,global_oom,task_memcg=/wsl-user/distro-173/system.slice/docker-2a5d38ec06ff9f4ba12777e191b892611e004e996a7335dd6756df2bc3ef9f2f.scope,task=python3.12,pid=28103,uid=0
+[Fri Dec 18 23:21:55 2026] Out of memory: Killed process 28103 (python3.12) total-vm:15129036kB, anon-rss:9376368kB, file-rss:228kB, shmem-rss:26256kB, UID:0 pgtables:26068kB oom_score_adj:0

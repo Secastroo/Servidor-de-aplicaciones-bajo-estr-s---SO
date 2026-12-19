@@ -1,0 +1,868 @@
+23:23:41
+               total        used        free      shared  buff/cache   available
+Mem:            9946         832        8711           8         579        9114
+Swap:           4096         355        3740
+23:23:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946         842        8701           8         579        9104
+Swap:           4096         355        3740
+23:23:45
+               total        used        free      shared  buff/cache   available
+Mem:            9946         834        8709           8         579        9112
+Swap:           4096         355        3740
+23:23:47
+               total        used        free      shared  buff/cache   available
+Mem:            9946         835        8708           8         579        9111
+Swap:           4096         355        3740
+23:23:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946         828        8715           8         579        9118
+Swap:           4096         355        3740
+23:23:51
+               total        used        free      shared  buff/cache   available
+Mem:            9946         827        8716           8         579        9119
+Swap:           4096         355        3740
+23:23:53
+               total        used        free      shared  buff/cache   available
+Mem:            9946         919        8624           8         579        9027
+Swap:           4096         354        3741
+23:23:55
+               total        used        free      shared  buff/cache   available
+Mem:            9946         943        8599           8         579        9003
+Swap:           4096         354        3741
+23:23:57
+               total        used        free      shared  buff/cache   available
+Mem:            9946         955        8587           8         579        8991
+Swap:           4096         354        3741
+23:24:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946         962        8580           8         579        8983
+Swap:           4096         354        3741
+23:24:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946         969        8573           8         580        8977
+Swap:           4096         354        3741
+23:24:04
+               total        used        free      shared  buff/cache   available
+Mem:            9946         972        8570           8         580        8974
+Swap:           4096         354        3741
+23:24:06
+               total        used        free      shared  buff/cache   available
+Mem:            9946         991        8550           8         580        8954
+Swap:           4096         354        3741
+23:24:08
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1008        8533           8         581        8938
+Swap:           4096         354        3741
+23:24:10
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1014        8526           8         581        8931
+Swap:           4096         353        3742
+23:24:12
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1005        8535           8         581        8941
+Swap:           4096         353        3742
+23:24:14
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1026        8514           8         582        8920
+Swap:           4096         353        3742
+23:24:16
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1071        8464           8         586        8875
+Swap:           4096         353        3742
+23:24:18
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1077        8458           8         587        8869
+Swap:           4096         353        3742
+23:24:20
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1098        8436           8         588        8848
+Swap:           4096         353        3742
+23:24:22
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1123        8401           8         598        8823
+Swap:           4096         353        3742
+23:24:24
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1149        8261           8         713        8797
+Swap:           4096         353        3742
+23:24:26
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1206        8119           8         796        8739
+Swap:           4096         353        3742
+23:24:28
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1233        8076           8         814        8713
+Swap:           4096         353        3742
+23:24:30
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1255        8043           8         824        8690
+Swap:           4096         353        3742
+23:24:32
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1287        7987           8         848        8659
+Swap:           4096         353        3742
+23:24:34
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1343        7912           8         867        8602
+Swap:           4096         353        3742
+23:24:36
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1513        7743           8         867        8433
+Swap:           4096         353        3742
+23:24:38
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1637        7619           8         867        8309
+Swap:           4096         353        3742
+23:24:40
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1785        7470           8         868        8161
+Swap:           4096         353        3742
+23:24:42
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1930        7325           8         868        8016
+Swap:           4096         353        3742
+23:24:44
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2084        7170           8         868        7862
+Swap:           4096         353        3742
+23:24:46
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2240        7014           8         869        7706
+Swap:           4096         353        3742
+23:24:48
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2373        6881           8         869        7573
+Swap:           4096         353        3742
+23:24:50
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2510        6744           8         869        7436
+Swap:           4096         353        3742
+23:24:52
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2654        6599           8         870        7292
+Swap:           4096         353        3742
+23:24:54
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2810        6443           8         870        7136
+Swap:           4096         353        3742
+23:24:56
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2966        6287           8         870        6980
+Swap:           4096         353        3742
+23:24:58
+               total        used        free      shared  buff/cache   available
+Mem:            9946        3365        5887           8         871        6581
+Swap:           4096         352        3743
+23:25:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        3833        5419           8         871        6113
+Swap:           4096         352        3743
+23:25:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946        4193        5059           8         871        5753
+Swap:           4096         352        3743
+23:25:04
+               total        used        free      shared  buff/cache   available
+Mem:            9946        4528        4723           8         871        5418
+Swap:           4096         352        3743
+23:25:06
+               total        used        free      shared  buff/cache   available
+Mem:            9946        4896        4355           8         872        5050
+Swap:           4096         352        3743
+23:25:08
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5235        4016           8         872        4711
+Swap:           4096         352        3743
+23:25:10
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5413        3838           8         872        4533
+Swap:           4096         352        3743
+23:25:12
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5480        3762           8         881        4466
+Swap:           4096         352        3743
+23:25:14
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5536        3690           8         898        4410
+Swap:           4096         352        3743
+23:25:16
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5545        3677           8         901        4401
+Swap:           4096         352        3743
+23:25:18
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5556        3666           8         902        4389
+Swap:           4096         352        3743
+23:25:21
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5580        3639           8         905        4366
+Swap:           4096         352        3743
+23:25:23
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5651        3561           8         912        4295
+Swap:           4096         352        3743
+23:25:25
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6108        3088         111        1030        3838
+Swap:           4096         352        3743
+23:25:27
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6127        3060         137        1066        3819
+Swap:           4096         352        3743
+23:25:29
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6122        3064         137        1066        3823
+Swap:           4096         352        3743
+23:25:31
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6115        3071         137        1066        3830
+Swap:           4096         352        3743
+23:25:33
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6097        3090         137        1066        3849
+Swap:           4096         352        3743
+23:25:35
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6007        3180         137        1066        3939
+Swap:           4096         352        3743
+23:25:37
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5995        3191         137        1066        3951
+Swap:           4096         352        3743
+23:25:39
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5988        3198         137        1067        3958
+Swap:           4096         352        3743
+23:25:41
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5977        3209         137        1067        3969
+Swap:           4096         352        3743
+23:25:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5970        3215         137        1067        3976
+Swap:           4096         352        3743
+23:25:45
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5960        3225         137        1068        3986
+Swap:           4096         352        3743
+23:25:47
+               total        used        free      shared  buff/cache   available
+Mem:            9946        5956        3228         137        1068        3989
+Swap:           4096         352        3743
+23:25:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6017        3168         137        1068        3929
+Swap:           4096         352        3743
+23:26:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6015        3167         137        1070        3931
+Swap:           4096         352        3743
+23:26:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6006        3176         137        1071        3940
+Swap:           4096         352        3743
+23:26:04
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6018        3164         137        1071        3928
+Swap:           4096         352        3743
+23:26:06
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6011        3171         137        1071        3935
+Swap:           4096         352        3743
+23:26:08
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6014        3166         137        1072        3931
+Swap:           4096         352        3743
+23:26:10
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6030        3151         137        1072        3916
+Swap:           4096         352        3743
+23:26:12
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6017        3163         137        1072        3928
+Swap:           4096         352        3743
+23:26:14
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6017        3163         137        1073        3929
+Swap:           4096         352        3743
+23:26:16
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6025        3155         137        1073        3921
+Swap:           4096         352        3743
+23:26:18
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6023        3156         137        1074        3923
+Swap:           4096         352        3743
+23:26:20
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6026        3152         137        1074        3919
+Swap:           4096         352        3743
+23:26:22
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6029        3149         137        1074        3917
+Swap:           4096         352        3743
+23:26:24
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6024        3154         137        1075        3922
+Swap:           4096         352        3743
+23:26:26
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6035        3143         137        1075        3911
+Swap:           4096         352        3743
+23:26:28
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6098        3078         137        1076        3847
+Swap:           4096         352        3743
+23:26:30
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6102        3074         137        1077        3843
+Swap:           4096         352        3743
+23:26:32
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6108        3068         137        1077        3838
+Swap:           4096         352        3743
+23:26:34
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6101        3075         137        1077        3845
+Swap:           4096         352        3743
+23:26:36
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6121        3054         137        1078        3825
+Swap:           4096         352        3743
+23:26:38
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6106        3068         137        1078        3839
+Swap:           4096         352        3743
+23:26:40
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6100        3075         137        1078        3846
+Swap:           4096         352        3743
+23:26:42
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6110        3064         137        1079        3836
+Swap:           4096         352        3743
+23:26:44
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6091        3083         137        1079        3854
+Swap:           4096         352        3743
+23:26:46
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6101        3073         137        1079        3845
+Swap:           4096         352        3743
+23:26:48
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6102        3071         137        1080        3844
+Swap:           4096         352        3743
+23:26:50
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6087        3085         137        1080        3858
+Swap:           4096         352        3743
+23:26:52
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6108        3064         137        1080        3838
+Swap:           4096         352        3743
+23:26:54
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6101        3071         137        1081        3845
+Swap:           4096         352        3743
+23:26:56
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6102        3070         137        1081        3844
+Swap:           4096         352        3743
+23:26:58
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6098        3074         137        1081        3848
+Swap:           4096         352        3743
+23:27:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6085        3086         137        1082        3861
+Swap:           4096         352        3743
+23:27:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6099        3071         137        1082        3846
+Swap:           4096         352        3743
+23:27:04
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6080        3090         137        1083        3866
+Swap:           4096         352        3743
+23:27:06
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6093        3077         137        1083        3853
+Swap:           4096         352        3743
+23:27:08
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6102        3067         137        1083        3843
+Swap:           4096         352        3743
+23:27:10
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6088        3082         137        1084        3858
+Swap:           4096         352        3743
+23:27:12
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6086        3083         137        1084        3859
+Swap:           4096         352        3743
+23:27:15
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6107        3062         137        1084        3839
+Swap:           4096         352        3743
+23:27:17
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6090        3078         137        1085        3856
+Swap:           4096         352        3743
+23:27:19
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6106        3062         137        1085        3840
+Swap:           4096         352        3743
+23:27:21
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6404        2763         137        1086        3542
+Swap:           4096         352        3743
+23:27:23
+               total        used        free      shared  buff/cache   available
+Mem:            9946        7085        2082         137        1086        2861
+Swap:           4096         352        3743
+23:27:26
+               total        used        free      shared  buff/cache   available
+Mem:            9946        7335        1832         137        1086        2611
+Swap:           4096         352        3743
+23:27:28
+               total        used        free      shared  buff/cache   available
+Mem:            9946        7963        1204         137        1086        1983
+Swap:           4096         352        3743
+23:27:30
+               total        used        free      shared  buff/cache   available
+Mem:            9946        8563         604         137        1086        1383
+Swap:           4096         352        3743
+23:27:33
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9100          91         137        1072         846
+Swap:           4096         352        3743
+23:27:35
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9153          99         137        1013         792
+Swap:           4096         352        3743
+23:27:37
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9164         101         137         989         782
+Swap:           4096         352        3743
+23:27:39
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9232          73         137         947         714
+Swap:           4096         353        3742
+23:27:41
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9264          91         137         898         681
+Swap:           4096         353        3742
+23:27:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9296          84         137         873         650
+Swap:           4096         354        3741
+23:27:45
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9326          99         137         829         620
+Swap:           4096         354        3741
+23:27:47
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9360          98         137         795         586
+Swap:           4096         356        3739
+23:27:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9439          85         137         729         507
+Swap:           4096         356        3739
+23:27:51
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9497         113         137         667         449
+Swap:           4096         360        3735
+23:27:54
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9512          94         137         647         433
+Swap:           4096         361        3734
+23:27:56
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9571          81         137         613         375
+Swap:           4096         364        3731
+23:27:58
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9613         110         137         542         333
+Swap:           4096         369        3726
+23:28:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9650          88         137         515         296
+Swap:           4096         370        3725
+23:28:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9675          94         137         489         271
+Swap:           4096         370        3725
+23:28:04
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9775          96         137         405         171
+Swap:           4096         377        3718
+23:28:06
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9787          92         104         363         158
+Swap:           4096         415        3680
+23:28:09
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9798          91          54         298         148
+Swap:           4096         466        3629
+23:28:11
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9801          87          54         300         145
+Swap:           4096         473        3622
+23:28:16
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9797          86          53         302         149
+Swap:           4096         535        3560
+23:28:32
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9771          86          53         328         175
+Swap:           4096         610        3485
+23:28:34
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9768          87          53         330         178
+Swap:           4096         636        3459
+23:28:38
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9769          86          53         330         177
+Swap:           4096         675        3420
+23:28:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9763          88          53         334         183
+Swap:           4096         721        3374
+23:28:45
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9695          86          52         403         251
+Swap:           4096         797        3298
+23:28:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9650          90          52         444         295
+Swap:           4096         836        3259
+23:28:52
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9637          88          52         460         309
+Swap:           4096         894        3201
+23:28:54
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9752          95          52         330         194
+Swap:           4096         941        3154
+23:28:57
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9723          86          52         372         222
+Swap:           4096        1006        3089
+23:29:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9709          89          52         382         236
+Swap:           4096        1146        2949
+23:29:05
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9122         622          52         418         824
+Swap:           4096        1182        2913
+23:29:07
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9643          73          52         451         303
+Swap:           4096        1189        2906
+23:29:12
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9645          84          52         449         300
+Swap:           4096        1241        2854
+23:29:15
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9647          84          52         448         299
+Swap:           4096        1279        2816
+23:29:20
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9655          85          52         439         291
+Swap:           4096        1417        2678
+23:29:26
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9665          84          52         430         281
+Swap:           4096        1476        2619
+23:29:30
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9666          83          52         428         280
+Swap:           4096        1537        2558
+23:29:33
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9672          84          52         423         274
+Swap:           4096        1600        2495
+23:29:37
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9692          86          52         400         253
+Swap:           4096        1711        2384
+23:29:39
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9700          85          52         394         246
+Swap:           4096        1777        2318
+23:29:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9703          84          52         391         243
+Swap:           4096        1839        2256
+23:29:48
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9717          85          52         379         229
+Swap:           4096        1951        2144
+23:29:53
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9721          86          52         373         225
+Swap:           4096        2012        2083
+23:30:00
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9732          86          52         363         214
+Swap:           4096        2112        1983
+23:30:10
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9727          86          52         367         219
+Swap:           4096        2169        1926
+23:30:15
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9728          81          52         366         218
+Swap:           4096        2279        1816
+23:30:19
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9748          82          52         344         198
+Swap:           4096        2415        1680
+23:30:28
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9757          82          52         335         189
+Swap:           4096        2505        1590
+23:30:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9764          82          52         329         182
+Swap:           4096        2604        1491
+23:30:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9768          79          52         327         177
+Swap:           4096        2673        1422
+23:30:58
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9769          81          52         325         176
+Swap:           4096        2706        1389
+23:31:02
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9777          81          52         317         169
+Swap:           4096        2759        1336
+23:31:05
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9797          80          52         296         149
+Swap:           4096        2921        1174
+23:31:11
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9761          79          52         334         185
+Swap:           4096        3149         946
+23:31:33
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9757          80          52         337         189
+Swap:           4096        3218         877
+23:31:40
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9745          80          52         349         201
+Swap:           4096        3363         732
+23:31:44
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9742          80          52         352         204
+Swap:           4096        3443         652
+23:31:47
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9751          79          52         344         195
+Swap:           4096        3510         585
+23:31:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9755          84          52         336         190
+Swap:           4096        3693         402
+23:31:56
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9755          81          52         338         191
+Swap:           4096        3867         228
+23:32:03
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9761          81          52         333         185
+Swap:           4096        3932         163
+23:32:07
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9753          80          52         341         193
+Swap:           4096        4011          84
+23:32:17
+               total        used        free      shared  buff/cache   available
+Mem:            9946        9770         131          52         321         176
+Swap:           4096        4096           0
+23:32:41
+               total        used        free      shared  buff/cache   available
+Mem:            9946        6897        2870          52         409        3049
+Swap:           4096        4093           2
+23:32:43
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2078        7731          26         386        7868
+Swap:           4096        4063          32
+23:32:45
+               total        used        free      shared  buff/cache   available
+Mem:            9946        2078        7730          26         388        7867
+Swap:           4096        4057          38
+23:32:47
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1003        8765           6         409        8943
+Swap:           4096         535        3560
+23:32:49
+               total        used        free      shared  buff/cache   available
+Mem:            9946         997        8770           6         409        8949
+Swap:           4096         535        3560
+23:32:51
+               total        used        free      shared  buff/cache   available
+Mem:            9946         995        8769           6         413        8951
+Swap:           4096         534        3561
+23:32:53
+               total        used        free      shared  buff/cache   available
+Mem:            9946         996        8767           6         413        8949
+Swap:           4096         534        3561
+23:32:55
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1011        8751           6         414        8934
+Swap:           4096         534        3561
+23:32:57
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1014        8748           6         414        8931
+Swap:           4096         534        3561
+23:32:59
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1012        8747           6         417        8934
+Swap:           4096         534        3561
+23:33:01
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1008        8750           6         418        8938
+Swap:           4096         534        3561
+23:33:03
+               total        used        free      shared  buff/cache   available
+Mem:            9946         995        8762           6         419        8950
+Swap:           4096         534        3562
+23:33:05
+               total        used        free      shared  buff/cache   available
+Mem:            9946        1012        8743           6         421        8934
+Swap:           4096         529        3566
+23:33:07
+               total        used        free      shared  buff/cache   available
+Mem:            9946         942        8812           6         423        9004
+Swap:           4096         477        3618
+23:33:09
+               total        used        free      shared  buff/cache   available
+Mem:            9946         962        8790           6         423        8983
+Swap:           4096         477        3618
+23:33:11
+               total        used        free      shared  buff/cache   available
+Mem:            9946         957        8776           6         444        8989
+Swap:           4096         477        3618
+23:33:13
+               total        used        free      shared  buff/cache   available
+Mem:            9946         961        8770           6         445        8984
+Swap:           4096         477        3618
+23:33:15
+               total        used        free      shared  buff/cache   available
+Mem:            9946         958        8773           6         445        8987
+Swap:           4096         477        3618
+23:33:17
+               total        used        free      shared  buff/cache   available
+Mem:            9946         931        8800           6         445        9015
+Swap:           4096         477        3618
+23:33:19
+               total        used        free      shared  buff/cache   available
+Mem:            9946         927        8804           6         445        9018
+Swap:           4096         477        3618
+23:33:21
+               total        used        free      shared  buff/cache   available
+Mem:            9946         924        8807           6         445        9021
+Swap:           4096         477        3618
+23:33:23
+               total        used        free      shared  buff/cache   available
+Mem:            9946         904        8828           6         445        9042
+Swap:           4096         477        3618
+23:33:25
+               total        used        free      shared  buff/cache   available
+Mem:            9946         916        8815           6         445        9030
+Swap:           4096         477        3618
+23:33:27
+               total        used        free      shared  buff/cache   available
+Mem:            9946         910        8822           6         445        9036
+Swap:           4096         477        3618
+23:33:30
+               total        used        free      shared  buff/cache   available
+Mem:            9946         905        8827           6         445        9041
+Swap:           4096         477        3618
+23:33:32
+               total        used        free      shared  buff/cache   available
+Mem:            9946         912        8819           6         445        9033
+Swap:           4096         477        3618
+23:33:34
+               total        used        free      shared  buff/cache   available
+Mem:            9946         906        8815           6         455        9039
+Swap:           4096         477        3618
+23:33:36
+               total        used        free      shared  buff/cache   available
+Mem:            9946         915        8806           6         455        9031
+Swap:           4096         477        3618
+23:33:38
+               total        used        free      shared  buff/cache   available
+Mem:            9946         909        8812           6         455        9037
+Swap:           4096         477        3618
+23:33:40
+               total        used        free      shared  buff/cache   available
+Mem:            9946         906        8816           6         455        9040
+Swap:           4096         477        3618
+23:33:42
+               total        used        free      shared  buff/cache   available
+Mem:            9946         913        8808           6         455        9033
+Swap:           4096         477        3618
+23:33:44
+               total        used        free      shared  buff/cache   available
+Mem:            9946         910        8798           6         468        9036
+Swap:           4096         477        3618
+23:33:46
+               total        used        free      shared  buff/cache   available
+Mem:            9946         918        8789           6         469        9027
+Swap:           4096         477        3618
+23:33:48
+               total        used        free      shared  buff/cache   available
+Mem:            9946         910        8797           6         469        9036
+Swap:           4096         477        3618
+23:33:50
+               total        used        free      shared  buff/cache   available
+Mem:            9946         906        8801           6         469        9040
+Swap:           4096         477        3618
+23:33:52
+               total        used        free      shared  buff/cache   available
+Mem:            9946         915        8793           6         469        9031
+Swap:           4096         477        3618
+23:33:54
+               total        used        free      shared  buff/cache   available
+Mem:            9946         908        8800           6         469        9038
+Swap:           4096         477        3618
+23:33:57
+               total        used        free      shared  buff/cache   available
+Mem:            9946         914        8794           6         469        9032
+Swap:           4096         477        3618
+23:33:59
+               total        used        free      shared  buff/cache   available
+Mem:            9946         911        8796           6         469        9034
+Swap:           4096         477        3618
+23:34:01
+               total        used        free      shared  buff/cache   available
+Mem:            9946         903        8805           6         469        9043
+Swap:           4096         477        3618
+23:34:03
+               total        used        free      shared  buff/cache   available
+Mem:            9946         907        8800           6         469        9039
+Swap:           4096         477        3619
+23:34:05
+               total        used        free      shared  buff/cache   available
+Mem:            9946         900        8808           6         469        9046
+Swap:           4096         476        3619
+23:34:07
+               total        used        free      shared  buff/cache   available
+Mem:            9946         901        8807           6         469        9045
+Swap:           4096         476        3619
+23:34:09
+               total        used        free      shared  buff/cache   available
+Mem:            9946         907        8800           6         469        9038
+Swap:           4096         476        3619
+23:34:11
+               total        used        free      shared  buff/cache   available
+Mem:            9946         902        8806           6         469        9044
+Swap:           4096         476        3619

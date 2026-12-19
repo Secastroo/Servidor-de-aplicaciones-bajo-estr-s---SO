@@ -1,0 +1,5 @@
+[23:18:18] Modo: solo. Preparando Jupyter
+[23:18:49] Iniciando el notebook original (IMG_SIZE = 1500). El PC puede ponerse lento.
+[23:22:07] El kernel del notebook murió a los 198 s
+[23:22:07] Recuperación: 60 s
+[23:23:19] Listo. Archivos en evidencias/original_solo/
