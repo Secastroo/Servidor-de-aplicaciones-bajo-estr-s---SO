@@ -1,0 +1,45 @@
+===== 4_recuperacion  Thu Dec 17 13:37:21 -05 2026 =====
+--- free -h
+               total        used        free      shared  buff/cache   available
+Mem:           9.7Gi       1.3Gi       7.1Gi       144Mi       1.6Gi       8.4Gi
+Swap:          4.0Gi          0B       4.0Gi
+--- uptime
+ 13:37:21 up  2:05,  1 user,  load average: 2.51, 7.69, 5.10
+--- docker stats
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+268779b95030   web        0.17%     53.28MiB / 9.714GiB   0.54%     11.7MB / 9.67MB   4.89MB / 0B      11
+93bad0f8021d   pgadmin    0.03%     235.5MiB / 9.714GiB   2.37%     2.11kB / 126B     109MB / 15.1MB   7
+bb2bc91eef0f   postgres   0.17%     181.6MiB / 9.714GiB   1.83%     8.41MB / 10.5MB   132MB / 2.71GB   7
+ec7bb26b71da   jupyter    0.00%     74.89MiB / 9.714GiB   0.75%     419kB / 285kB     12.9MB / 135kB   3
+--- procesos (top)
+top - 13:37:22 up  2:05,  1 user,  load average: 2.39, 7.58, 5.08
+Tasks:  72 total,   1 running,  71 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.7 us,  0.7 sy,  0.0 ni, 98.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   9946.8 total,   7296.0 free,   1305.9 used,   1664.0 buff/cache     
+MiB Swap:   4096.0 total,   4096.0 free,      0.0 used.   8640.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   24524  15752  11668 S   0.0   0.2   0:02.58 /sbin/init
+      2 root      20   0    3820   2524   2392 S   0.0   0.0   0:00.03 /init
+      3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-watcher
+      7 root      20   0    3820   2296   2184 S   0.0   0.0   0:00.00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+     50 root      19  -1   50400  17236  15896 S   0.0   0.2   0:00.96 /usr/lib/systemd/systemd-journald
+     67 systemd+  20   0   22416  14556  12080 S   0.0   0.1   0:00.24 /usr/lib/systemd/systemd-resolved
+     89 root      20   0   34640  12184   9284 S   0.0   0.1   0:04.30 /usr/lib/systemd/systemd-udevd
+    157 root      20   0    2888   2076   1948 S   0.0   0.0   0:00.07 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+    158 root      20   0    4472   3228   2976 S   0.0   0.0   0:00.07 /usr/sbin/cron -f -P
+    159 message+  20   0    9012   5736   4756 S   0.0   0.1   0:00.39 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --sy+
+    163 root      20   0   44116  29816  14672 S   0.0   0.3   0:00.29 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+    170 root      20   0   18448   9492   8212 S   0.0   0.1   0:00.29 /usr/lib/systemd/systemd-logind
+    238 syslog    20   0  220548   6088   4784 S   0.0   0.1   0:00.26 /usr/sbin/rsyslogd -n -iNONE
+    265 _chrony   20   0   20424   6412   5640 S   0.0   0.1   0:00.30 /usr/sbin/chronyd -n -F 1 -x
+    274 _chrony   20   0   12096   2500   1860 S   0.0   0.0   0:00.00 /usr/sbin/chronyd -n -F 1 -x
+    279 root      20   0  123480  32652  18052 S   0.0   0.3   0:00.20 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-+
+    280 root      20   0 2630744  65868  32748 S   0.0   0.6   2:01.92 /usr/bin/containerd
+    283 root      20   0    5492   2880   2700 S   0.0   0.0   0:00.01 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:+
+--- pg_stat_activity
+ application_name | state | wait_event_type | count 
+------------------+-------+-----------------+-------
+ boletas-monitor  | idle  | Client          |     1
+(1 row)
+
