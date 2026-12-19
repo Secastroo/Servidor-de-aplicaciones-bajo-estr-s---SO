@@ -19,6 +19,7 @@ services:
     build: ./jupyter
     container_name: jupyter
     env_file: .env
+    shm_size: 2gb          # el notebook original usa num_workers=2 y necesita memoria compartida
     ports: ["8888:8888"]
     volumes: ["./notebooks:/notebooks"]
 
@@ -28,6 +29,8 @@ services:
     env_file: .env
     environment:
       POSTGRES_HOST: postgres
+    volumes:
+      - /proc:/host/proc:ro   # solo lectura: la tabla de procesos ve los del Linux anfitrión
     ports: ["3000:3000"]
     depends_on: [postgres]
 
