@@ -1,5 +1,5 @@
 # Mini-proyecto SO: servidor de aplicaciones bajo estrés
-
+David Alejandro López Álvarez (2559790), Santiago Velandia Lozano (2559822), Sebastián Castro Cárdenas (2559772)
 Tema: venta de boletas para un concierto.
 
 ## Servicios
