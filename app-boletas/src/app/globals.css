@@ -8,3 +8,24 @@ input { width: 90px; background: #0f172a; color: inherit; border: 1px solid #475
 button, a.boton { background: #38bdf8; color: #0f172a; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; font-weight: 600; text-decoration: none; font-size: 14px; }
 button.parar { background: #f87171; }
 .error { color: #fca5a5; font-size: 13px; }
+h2 { margin-top: 28px; font-size: 20px; }
+h2 small { font-size: 13px; font-weight: 400; color: #94a3b8; }
+.tabla { overflow-x: auto; background: #1e293b; border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 6px 10px; text-align: left; border-bottom: 1px solid #334155; white-space: nowrap; }
+th { color: #94a3b8; font-weight: 600; }
+td:last-child { white-space: normal; font-family: ui-monospace, monospace; font-size: 12px; color: #cbd5e1; }
+.nota { color: #94a3b8; font-size: 12px; }
+.graficas { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.grafica svg { width: 100%; height: auto; display: block; }
+.grafica-titulo { font-weight: 600; font-size: 14px; }
+.grafica-titulo span { color: #94a3b8; font-weight: 400; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: #cbd5e1; margin: 6px 0 2px; }
+.leyenda i, .tooltip i { display: inline-block; width: 10px; height: 3px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+.leyenda b { color: #e2e8f0; }
+.rejilla { stroke: #334155; stroke-width: 1; }
+.referencia { stroke: #94a3b8; stroke-width: 1; stroke-dasharray: 4 4; }
+.cursor { stroke: #94a3b8; stroke-width: 1; }
+.eje { fill: #94a3b8; font-size: 10px; }
+.tooltip { position: absolute; top: 4px; transform: translateX(-50%); background: #0f172a; border: 1px solid #475569; border-radius: 6px; padding: 6px 8px; font-size: 12px; pointer-events: none; white-space: nowrap; z-index: 2; }
+.tt-hora { color: #94a3b8; margin-bottom: 2px; }

@@ -1,0 +1,192 @@
+23:18:39
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     68.98MiB / 9.714GiB   0.69%     586B / 126B       0B / 0B           2
+6a8e33f701fd   pgadmin    0.08%     293.8MiB / 9.714GiB   2.95%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.17%     22.88MiB / 9.714GiB   0.23%     13.6kB / 25kB     8.19kB / 0B       11
+a12d0bb2529f   postgres   0.16%     46.39MiB / 9.714GiB   0.47%     25.3kB / 10.7kB   59.6MB / 53.4MB   7
+23:18:44
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     68.92MiB / 9.714GiB   0.69%     656B / 126B       0B / 0B           2
+6a8e33f701fd   pgadmin    0.03%     293.8MiB / 9.714GiB   2.95%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.10%     23.1MiB / 9.714GiB    0.23%     15.4kB / 28.2kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.15%     46.46MiB / 9.714GiB   0.47%     26.9kB / 11.4kB   59.6MB / 53.4MB   7
+23:18:50
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    100.87%   117.3MiB / 9.714GiB   1.18%     656B / 126B       5.49MB / 0B       3
+6a8e33f701fd   pgadmin    0.05%     294.3MiB / 9.714GiB   2.96%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.12%     23.3MiB / 9.714GiB    0.23%     16.5kB / 30.8kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   1.66%     46.36MiB / 9.714GiB   0.47%     29.3kB / 12.2kB   59.6MB / 53.5MB   7
+23:18:55
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    92.83%    310.8MiB / 9.714GiB   3.12%     656B / 126B       282MB / 0B        31
+6a8e33f701fd   pgadmin    0.04%     294.3MiB / 9.714GiB   2.96%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.14%     23.2MiB / 9.714GiB    0.23%     17.4kB / 32.8kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.23%     46.62MiB / 9.714GiB   0.47%     31.4kB / 13.2kB   59.6MB / 53.5MB   7
+23:19:00
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    100.64%   1.32GiB / 9.714GiB    13.59%    726B / 126B       325MB / 762kB     31
+6a8e33f701fd   pgadmin    0.18%     294.3MiB / 9.714GiB   2.96%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.43%     22.38MiB / 9.714GiB   0.23%     18.2kB / 34.8kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.25%     46.79MiB / 9.714GiB   0.47%     33.4kB / 14.1kB   59.6MB / 53.5MB   7
+23:19:05
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    100.60%   2.722GiB / 9.714GiB   28.03%    726B / 126B       325MB / 1.13MB    31
+6a8e33f701fd   pgadmin    0.05%     294.3MiB / 9.714GiB   2.96%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.13%     22.05MiB / 9.714GiB   0.22%     19.1kB / 36.9kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.10%     46.48MiB / 9.714GiB   0.47%     35.5kB / 14.9kB   59.6MB / 53.5MB   7
+23:19:11
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    100.80%   3.928GiB / 9.714GiB   40.44%    726B / 126B       325MB / 1.14MB    31
+6a8e33f701fd   pgadmin    0.03%     294.3MiB / 9.714GiB   2.96%     1.48kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.14%     22.76MiB / 9.714GiB   0.23%     20.1kB / 39.3kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.16%     46.93MiB / 9.714GiB   0.47%     38.3kB / 16.1kB   59.6MB / 53.6MB   7
+23:19:16
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    117.03%   4.574GiB / 9.714GiB   47.08%    726B / 126B       363MB / 1.14MB    24
+6a8e33f701fd   pgadmin    0.03%     294.1MiB / 9.714GiB   2.96%     1.55kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.12%     22.67MiB / 9.714GiB   0.23%     21kB / 41.3kB     8.19kB / 0B       11
+a12d0bb2529f   postgres   0.12%     46.95MiB / 9.714GiB   0.47%     39.9kB / 16.8kB   59.6MB / 53.6MB   7
+23:19:21
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    101.16%   5.663GiB / 9.714GiB   58.30%    726B / 126B       388MB / 1.17MB    33
+6a8e33f701fd   pgadmin    0.05%     294.6MiB / 9.714GiB   2.96%     1.55kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        0.16%     22.64MiB / 9.714GiB   0.23%     21.6kB / 42.9kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.18%     46.97MiB / 9.714GiB   0.47%     41.9kB / 17.6kB   59.6MB / 53.6MB   7
+23:19:26
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    99.92%    7.025GiB / 9.714GiB   72.32%    726B / 126B       388MB / 1.62MB    33
+6a8e33f701fd   pgadmin    0.89%     294.8MiB / 9.714GiB   2.96%     1.55kB / 126B     106MB / 15.1MB    7
+811311b5cf0f   web        1.41%     22.91MiB / 9.714GiB   0.23%     22.7kB / 45.3kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.47%     46.9MiB / 9.714GiB    0.47%     43.9kB / 18.4kB   59.6MB / 53.6MB   7
+23:19:32
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    101.46%   7.536GiB / 9.714GiB   77.59%    726B / 126B       388MB / 2.88MB    33
+6a8e33f701fd   pgadmin    0.05%     292.9MiB / 9.714GiB   2.95%     1.55kB / 126B     106MB / 15.7MB    7
+811311b5cf0f   web        0.25%     22.78MiB / 9.714GiB   0.23%     23.5kB / 47.4kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.26%     46.42MiB / 9.714GiB   0.47%     46.4kB / 19.4kB   59.7MB / 53.7MB   7
+23:19:37
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    99.86%    7.886GiB / 9.714GiB   81.18%    796B / 126B       388MB / 2.88MB    33
+6a8e33f701fd   pgadmin    0.05%     292.3MiB / 9.714GiB   2.94%     1.55kB / 126B     106MB / 15.7MB    7
+811311b5cf0f   web        0.16%     22.23MiB / 9.714GiB   0.22%     24.3kB / 49.4kB   8.19kB / 0B       11
+a12d0bb2529f   postgres   0.09%     45.57MiB / 9.714GiB   0.46%     48.4kB / 20.3kB   59.7MB / 53.7MB   7
+23:19:41
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    101.62%   8.114GiB / 9.714GiB   83.53%    796B / 126B       393MB / 4.63MB    33
+6a8e33f701fd   pgadmin    0.03%     256.4MiB / 9.714GiB   2.58%     1.55kB / 126B     106MB / 15.7MB    7
+811311b5cf0f   web        39.76%    27.36MiB / 9.714GiB   0.28%     26.1kB / 51.5kB   8.04MB / 0B       11
+a12d0bb2529f   postgres   9.68%     35.52MiB / 9.714GiB   0.36%     50.4kB / 21.2kB   64.7MB / 53.7MB   7
+23:19:47
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    101.12%   8.378GiB / 9.714GiB   86.25%    796B / 126B       396MB / 82.5MB    33
+6a8e33f701fd   pgadmin    0.05%     249.3MiB / 9.714GiB   2.51%     1.55kB / 126B     106MB / 15.7MB    7
+811311b5cf0f   web        0.39%     26.14MiB / 9.714GiB   0.26%     27.4kB / 55kB     21.2MB / 0B       11
+a12d0bb2529f   postgres   0.28%     33.68MiB / 9.714GiB   0.34%     52.4kB / 22.2kB   67.4MB / 53.7MB   7
+23:19:53
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+2a5d38ec06ff   jupyter    5.10%     8.487GiB / 9.714GiB   87.37%    796B / 126B       396MB / 348MB    33
+6a8e33f701fd   pgadmin    0.07%     239.3MiB / 9.714GiB   2.41%     1.55kB / 126B     114MB / 21.8MB   7
+811311b5cf0f   web        0.40%     46.58MiB / 9.714GiB   0.47%     28.9kB / 58.7kB   68.7MB / 0B      11
+a12d0bb2529f   postgres   0.11%     34.51MiB / 9.714GiB   0.35%     56.9kB / 24kB     100MB / 54.3MB   7
+23:20:14
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+2a5d38ec06ff   jupyter    181.19%   8.419GiB / 9.714GiB   86.68%    796B / 126B       550MB / 759MB    33
+6a8e33f701fd   pgadmin    0.03%     225.3MiB / 9.714GiB   2.27%     1.55kB / 126B     114MB / 36.4MB   7
+811311b5cf0f   web        0.14%     48.5MiB / 9.714GiB    0.49%     30.5kB / 62.4kB   78.2MB / 688kB   11
+a12d0bb2529f   postgres   0.23%     48.93MiB / 9.714GiB   0.49%     59.7kB / 25.2kB   120MB / 54.3MB   7
+23:20:20
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+2a5d38ec06ff   jupyter    168.73%   8.505GiB / 9.714GiB   87.56%    796B / 126B       587MB / 1.18GB   33
+6a8e33f701fd   pgadmin    0.08%     211.2MiB / 9.714GiB   2.12%     1.55kB / 126B     114MB / 49.9MB   7
+811311b5cf0f   web        0.18%     40.59MiB / 9.714GiB   0.41%     31.8kB / 65.2kB   78.2MB / 999kB   11
+a12d0bb2529f   postgres   0.17%     40.08MiB / 9.714GiB   0.40%     62.5kB / 26.5kB   120MB / 54.3MB   7
+23:20:29
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+2a5d38ec06ff   jupyter    76.16%    8.69GiB / 9.714GiB    89.46%    866B / 126B       590MB / 2.64GB   33
+6a8e33f701fd   pgadmin    0.25%     155.2MiB / 9.714GiB   1.56%     1.55kB / 126B     118MB / 107MB    7
+811311b5cf0f   web        2.06%     43.35MiB / 9.714GiB   0.44%     39.9kB / 80.7kB   130MB / 3.88MB   11
+a12d0bb2529f   postgres   0.93%     40.05MiB / 9.714GiB   0.40%     77.1kB / 33.7kB   154MB / 57.1MB   7
+23:21:15
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    6.07%     1.047GiB / 9.714GiB   10.78%    866B / 126B       1.18GB / 3.87GB   11
+6a8e33f701fd   pgadmin    0.05%     112.6MiB / 9.714GiB   1.13%     1.62kB / 126B     413MB / 148MB     7
+811311b5cf0f   web        0.25%     13.32MiB / 9.714GiB   0.13%     47kB / 93.6kB     496MB / 13MB      11
+a12d0bb2529f   postgres   0.19%     19.17MiB / 9.714GiB   0.19%     88.9kB / 39.7kB   313MB / 65.8MB    7
+23:22:02
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    34.80%    11MiB / 9.714GiB      0.11%     866B / 126B       1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.11%     112.8MiB / 9.714GiB   1.13%     1.62kB / 126B     413MB / 148MB     7
+811311b5cf0f   web        0.19%     12.62MiB / 9.714GiB   0.13%     48kB / 95.8kB     496MB / 13MB      11
+a12d0bb2529f   postgres   0.46%     21.2MiB / 9.714GiB    0.21%     90.5kB / 40.4kB   314MB / 66.1MB    7
+23:22:08
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     10.84MiB / 9.714GiB   0.11%     866B / 126B       1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     112.8MiB / 9.714GiB   1.13%     1.62kB / 126B     413MB / 148MB     7
+811311b5cf0f   web        0.36%     12.65MiB / 9.714GiB   0.13%     49kB / 98.2kB     496MB / 13MB      11
+a12d0bb2529f   postgres   0.61%     23.77MiB / 9.714GiB   0.24%     92.9kB / 41.4kB   314MB / 66.2MB    7
+23:22:13
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     10.7MiB / 9.714GiB    0.11%     866B / 126B       1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.03%     112.8MiB / 9.714GiB   1.13%     1.62kB / 126B     413MB / 148MB     7
+811311b5cf0f   web        0.23%     12.75MiB / 9.714GiB   0.13%     49.7kB / 99.8kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.19%     28.59MiB / 9.714GiB   0.29%     94.9kB / 42.2kB   314MB / 66.2MB    7
+23:22:18
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     10.48MiB / 9.714GiB   0.11%     866B / 126B       1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     113MiB / 9.714GiB     1.14%     1.62kB / 126B     413MB / 148MB     7
+811311b5cf0f   web        0.16%     12.71MiB / 9.714GiB   0.13%     50.5kB / 102kB    496MB / 13MB      11
+a12d0bb2529f   postgres   0.17%     28.55MiB / 9.714GiB   0.29%     96.9kB / 43.1kB   314MB / 66.2MB    7
+23:22:23
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.766MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     114.5MiB / 9.714GiB   1.15%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.12%     13.06MiB / 9.714GiB   0.13%     51.5kB / 104kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.12%     28.84MiB / 9.714GiB   0.29%     99kB / 43.9kB    314MB / 66.2MB    7
+23:22:29
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.13%     114.1MiB / 9.714GiB   1.15%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.11%     13.29MiB / 9.714GiB   0.13%     52.5kB / 107kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.12%     28.75MiB / 9.714GiB   0.29%     101kB / 44.9kB   314MB / 66.4MB    7
+23:22:34
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     114.1MiB / 9.714GiB   1.15%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.15%     13.35MiB / 9.714GiB   0.13%     53.4kB / 109kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.09%     28.57MiB / 9.714GiB   0.29%     103kB / 45.8kB   315MB / 66.4MB    7
+23:22:39
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     114.1MiB / 9.714GiB   1.15%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.27%     13.32MiB / 9.714GiB   0.13%     54.2kB / 111kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.12%     28.62MiB / 9.714GiB   0.29%     105kB / 46.6kB   315MB / 66.4MB    7
+23:22:45
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.14%     113.8MiB / 9.714GiB   1.14%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.78%     14.1MiB / 9.714GiB    0.14%     56.2kB / 114kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.34%     28.52MiB / 9.714GiB   0.29%     107kB / 47.4kB   315MB / 66.4MB    7
+23:22:50
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     866B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.05%     113.6MiB / 9.714GiB   1.14%     1.62kB / 126B    413MB / 148MB     7
+811311b5cf0f   web        0.17%     14.36MiB / 9.714GiB   0.14%     57.1kB / 116kB   496MB / 13MB      11
+a12d0bb2529f   postgres   4.36%     29.31MiB / 9.714GiB   0.29%     110kB / 48.5kB   315MB / 66.4MB    7
+23:22:55
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     936B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.31%     114.1MiB / 9.714GiB   1.15%     1.62kB / 126B    414MB / 148MB     7
+811311b5cf0f   web        0.14%     14.57MiB / 9.714GiB   0.15%     58kB / 118kB     496MB / 13MB      11
+a12d0bb2529f   postgres   0.21%     28.89MiB / 9.714GiB   0.29%     112kB / 49.5kB   315MB / 66.4MB    7
+23:23:01
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     936B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.04%     114.1MiB / 9.714GiB   1.15%     1.62kB / 126B    414MB / 148MB     7
+811311b5cf0f   web        0.13%     13.76MiB / 9.714GiB   0.14%     59kB / 121kB     496MB / 13MB      11
+a12d0bb2529f   postgres   0.10%     29MiB / 9.714GiB      0.29%     114kB / 50.3kB   315MB / 66.4MB    7
+23:23:06
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+2a5d38ec06ff   jupyter    0.00%     9.746MiB / 9.714GiB   0.10%     936B / 126B      1.28GB / 3.87GB   2
+6a8e33f701fd   pgadmin    0.03%     113.6MiB / 9.714GiB   1.14%     1.62kB / 126B    414MB / 148MB     7
+811311b5cf0f   web        0.12%     13.09MiB / 9.714GiB   0.13%     59.8kB / 123kB   496MB / 13MB      11
+a12d0bb2529f   postgres   0.12%     28.89MiB / 9.714GiB   0.29%     116kB / 51.1kB   315MB / 66.4MB    7

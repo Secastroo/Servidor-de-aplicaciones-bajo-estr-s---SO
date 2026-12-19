@@ -1,0 +1,8 @@
+Resultado:                      el kernel murió a los 538 s
+Swap máxima usada:              4096 MB
+RAM libre mínima:               67 MB
+Swap entrando/saliendo (máx):   7268 / 97128 KB/s
+Procesos en cola (r, máx):      37
+Procesos bloqueados (b, máx):   40
+CPU esperando disco (wa, máx):  99 %
+OOM Killer:                     [Fri Dec 18 23:32:39 2026] Out of memory: Killed process 30915 (python3.12) total-vm:15128128kB, anon-rss:9293

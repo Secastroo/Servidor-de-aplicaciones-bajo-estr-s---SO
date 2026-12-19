@@ -1,0 +1,6 @@
+[23:23:19] Modo: simultaneo. Preparando Jupyter
+[23:23:51] Iniciando fila virtual y reportes
+[23:24:13] Iniciando el notebook original (IMG_SIZE = 1500). El PC puede ponerse lento.
+[23:33:11] El kernel del notebook murió a los 538 s
+[23:33:11] Recuperación: 60 s
+[23:34:54] Listo. Archivos en evidencias/original_simultaneo/
