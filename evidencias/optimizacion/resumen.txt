@@ -1,0 +1,6 @@
+Medida                                Sin límite   Jupyter 2 CPU
+Entrenamiento (segundos por batch)           5.4             8.2
+Fila virtual (peticiones/s)                 73.0            74.2
+Fila virtual (ms por petición)              1438            1427
+Reportes (ms por consulta)                  4539            4227
+CPU total (%)                                 99              96
